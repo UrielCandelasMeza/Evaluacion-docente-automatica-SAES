@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Evaluacion docente automática SAES",
+  "short_name": "Evaluacion docente",
+  "author": "Uriel Candelas Meza",
+  "homepage_url": "https://github.com/UrielCandelasMeza",
+  "version": "1.0.0",
+  "description": "Completa automáticamente formularios de evaluación docente",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
