@@ -1,42 +1,67 @@
-# Extensión Evaluación Docente Automática SAES
+# Evaluación Docente Automática
 
-## Instalación
+[![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-blue.svg)](https://chromewebstore.google.com/detail/bleaikjccjebmoebcahiafgnbahkckah?utm_source=item-share-cb)
+[![Version](https://img.shields.io/badge/version-1.0.0-green.svg)](https://github.com/UrielCandelasMeza)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-1. Descarga todos los archivos (manifest.json, popup.html, popup.js)
-2. Crea una carpeta llamada "Evaluacion_SAES"
-3. Coloca todos los archivos dentro de esta carpeta
-4. Crea iconos (opcional):
-   - icon16.png (16x16 píxeles)
-   - icon48.png (48x48 píxeles)
-   - icon128.png (128x128 píxeles)
+**Evaluacion docente automática** es una extensión de productividad diseñada para simplificar y agilizar el proceso de evaluación docente en el sistema SAES. Permite completar formularios de evaluación de manera inteligente y automática basándose en una calificación general seleccionada por el usuario.
 
-## Cargar la extensión en Chrome:
+---
 
-1. Abre Chrome y ve a: chrome://extensions/
-2. Activa el "Modo de desarrollador" (esquina superior derecha)
-3. Haz clic en "Cargar extensión sin empaquetar"
-4. Selecciona la carpeta "Evaluacion_SAES"
-5. ¡Listo! La extensión está instalada
+## 🌐 Instalación Oficial
 
-## Uso:
+Puedes instalar Evalacion docente automática directamente desde la **Chrome Web Store**:
 
-1. Abre el formulario de evaluación en SAES
-2. Haz clic en el ícono de la extensión
-3. Selecciona la calificación general
-4. Presiona "Llenar Formulario"
-5. Revisa las respuestas y haz clic en "Aceptar"
+👉 [**Descargar la extension en Chrome Web Store**](https://chromewebstore.google.com/detail/bleaikjccjebmoebcahiafgnbahkckah?utm_source=item-share-cb)
 
-## Reglas aplicadas:
+---
 
-- **Excelente/Bueno**: SIEMPRE (valor 3)
-- **Regular**: A VECES (valor 2)
-- **Malo**: A VECES (valor 2)
-- **Pésimo**: NUNCA (valor 1)
-- **Pregunta 9**: Siempre responde NUNCA (automático)
+## 🚀 Características Principales
 
-## Notas:
+- **Automatización Inteligente**: Llena múltiples campos del formulario con un solo clic.
+- **Calificaciones Personalizables**: Ofrece 5 niveles de calificación (Excelente a Pésimo).
+- **Lógica Adaptativa**: Los campos de selección y checkboxes se ajustan dinámicamente según la calificación elegida.
+- **Seguridad**: La extensión no envía el formulario automáticamente, permitiendo una revisión final por parte del usuario.
+- **Interfaz Moderna**: Diseño intuitivo con colores institucionales y fácil de usar.
 
-- La extensión NO envía el formulario automáticamente
-- Siempre revisa las respuestas antes de enviar
-- Los checkboxes se marcan según la calificación
-- Es compatible con el formulario actual de SAES
+## 🛠️ Instalación (Desarrollo)
+
+Para instalar la extensión localmente en Google Chrome:
+
+1. **Clonar o Descargar**: Descarga el código fuente de este repositorio.
+2. **Acceder a Extensiones**: Abre Chrome y navega a `chrome://extensions/`.
+3. **Modo Desarrollador**: Activa el interruptor de "Modo de desarrollador" en la esquina superior derecha.
+4. **Cargar Extensión**: Haz clic en el botón "Cargar extensión sin empaquetar".
+5. **Seleccionar Carpeta**: Selecciona el directorio raíz donde se encuentran los archivos del proyecto (`manifest.json`, `popup.html`, etc.).
+
+## 📖 Modo de Uso
+
+1. Inicia sesión en tu portal **SAES** y navega a la sección de **Calificaciones** donde apareceran los docentes correspondientes a cada unidad de aprendizaje.
+2. Una vez dentro del formulario del profesor, haz clic en el icono de **Evaluacion Docente Automática** en tu barra de extensiones.
+3. Selecciona la **Calificación General** que deseas otorgar.
+4. Presiona el botón **"Llenar Formulario"**.
+5. Revisa que las respuestas sean de tu agrado y presiona el botón **"Aceptar"** original del SAES para enviar.
+
+## ⚙️ Reglas de Llenado
+
+La extensión sigue una lógica predefinida para garantizar coherencia en las respuestas:
+
+- **Excelente/Bueno**: Selecciona "SIEMPRE" (3) y marca la mayoría de los checkboxes.
+- **Regular**: Selecciona "A VECES" (2) y marca una cantidad moderada de checkboxes.
+- **Malo**: Selecciona "A VECES" (2).
+- **Pésimo**: Selecciona "NUNCA" (1).
+- **Excepciones**: La **Pregunta 9** siempre se responde con "NUNCA" de forma automática según los estándares requeridos.
+
+## 📝 Notas y Advertencias
+
+- Esta herramienta es un asistente de llenado; la responsabilidad final de la evaluación recae en el usuario.
+- Asegúrate de estar en la URL correcta (`evaluacion_profesor.aspx`) para que la extensión funcione correctamente.
+- No se recopilan ni envían datos personales fuera del navegador.
+
+## 🤝 Contribuciones
+
+Si deseas mejorar la lógica de llenado o añadir nuevas funcionalidades, ¡los Pull Requests son bienvenidos!
+
+---
+
+Desarrollado por [Uriel Candelas Meza](https://github.com/UrielCandelasMeza)
